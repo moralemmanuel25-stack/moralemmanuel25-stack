@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0a3069,50:1f6feb,100:54aeff&height=220&section=header&text=Emmanuel%20Moral&fontColor=ffffff&fontSize=50&fontAlignY=36&animation=fadeIn&desc=Student%20%E2%80%A2%20Web%20Developer&descAlignY=56" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0a3069,50:1f6feb,100:54aeff&height=220&section=header&text=Emmanuel Andre%20Moral&fontColor=ffffff&fontSize=50&fontAlignY=36&animation=fadeIn&desc=Student%20%E2%80%A2%20Web%20Developer&descAlignY=56" />
 
 <div align="center">
 
