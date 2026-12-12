@@ -1,31 +1,28 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=220&section=header&text=Emmanuel%20Moral&fontColor=ffffff&fontSize=50&fontAlignY=36&desc=Student%20%E2%80%A2%20Web%20Developer&descAlignY=56" />
 
-<div align="center">
+# Emmanuel Andre B. Moral
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&center=true&vCenter=true&width=500&lines=Welcome+to+my+profile!;Learning+web+development;Exploring+3D+and+networking" />
+Student • Web Developer
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-6366f1?style=for-the-badge)](https://moralemmanuel25-stack.github.io/portfolio/)
-![Profile views](https://komarev.com/ghpvc/?username=moralemmanuel25-stack&color=6366f1&style=for-the-badge)
+[![Portfolio](https://img.shields.io/badge/Portfolio-24292f?style=flat-square)](https://moralemmanuel25-stack.github.io/portfolio/)
+![Profile views](https://komarev.com/ghpvc/?username=moralemmanuel25-stack&color=6e7781&style=flat-square)
 
-## 👋 About Me
+---
 
-I'm a student learning to build websites, one project at a time.
+### About
 
-🌱 Currently learning web development  
-🧊 Exploring 3D on the web  
-🌐 Practicing network design
+I'm a student learning to build websites, one project at a time.  
+Currently exploring web development, 3D on the web, and networking.
 
-## 🛠️ Tools
+### Tools
 
-![Tools](https://skillicons.dev/icons?i=html,css,js,threejs,git,github)
+![HTML](https://img.shields.io/badge/HTML-24292f?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-24292f?style=flat-square&logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-24292f?style=flat-square&logo=javascript&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-24292f?style=flat-square&logo=threedotjs&logoColor=white)
+![Git](https://img.shields.io/badge/Git-24292f?style=flat-square&logo=git&logoColor=white)
+![Packet Tracer](https://img.shields.io/badge/Packet_Tracer-24292f?style=flat-square&logo=cisco&logoColor=white)
 
-![Packet Tracer](https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
-
-## 🚀 Featured Project
+### Featured Project
 
 **[My Portfolio](https://github.com/moralemmanuel25-stack/portfolio)**  
-My personal site, hosted with GitHub Pages.
-
-</div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" />
+A personal site hosted with GitHub Pages.
