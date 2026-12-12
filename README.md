@@ -1,11 +1,11 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=220&section=header&text=Emmanuel%20Moral&fontColor=ffffff&fontSize=50&fontAlignY=36&desc=Student%20%E2%80%A2%20Web%20Developer&descAlignY=56" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0a3069,50:1f6feb,100:54aeff&height=220&section=header&text=Emmanuel%20Moral&fontColor=ffffff&fontSize=50&fontAlignY=36&animation=fadeIn&desc=Student%20%E2%80%A2%20Web%20Developer&descAlignY=56" />
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&center=true&vCenter=true&width=500&lines=Welcome+to+my+profile!;Learning+web+development;Exploring+3D+and+networking" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&color=1f6feb&center=true&vCenter=true&width=500&lines=Welcome+to+my+profile!;Learning+web+development;Exploring+3D+and+networking" />
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-6366f1?style=for-the-badge)](https://moralemmanuel25-stack.github.io/portfolio/)
-![Profile views](https://komarev.com/ghpvc/?username=moralemmanuel25-stack&color=6366f1&style=for-the-badge)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-1f6feb?style=for-the-badge)](https://moralemmanuel25-stack.github.io/portfolio/)
+![Profile views](https://komarev.com/ghpvc/?username=moralemmanuel25-stack&color=1f6feb&style=for-the-badge)
 
 ## 👋 About Me
 
@@ -28,4 +28,4 @@ My personal site, hosted with GitHub Pages.
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0a3069,50:1f6feb,100:54aeff&height=100&section=footer" />
