@@ -1,24 +1,26 @@
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0a3069,50:1f6feb,100:54aeff&height=220&section=header&text=Emmanuel%20Moral&fontColor=ffffff&fontSize=50&fontAlignY=36&animation=fadeIn&desc=Student%20%E2%80%A2%20Web%20Developer&descSize=18&descAlignY=56" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0a3069&height=160&text=Emmanuel%20Moral&fontColor=ffffff&fontSize=42&fontAlignY=42&desc=Student%20%7C%20Aspiring%20Web%20Developer&descSize=17&descAlignY=70" />
 
 <div align="center">
 
-**[Visit My Portfolio](https://moralemmanuel25-stack.github.io/portfolio/)**
+[Portfolio](https://moralemmanuel25-stack.github.io/portfolio/) &nbsp;|&nbsp; [Repositories](https://github.com/moralemmanuel25-stack?tab=repositories)
 
-### About
+### Profile
 
-I'm a student learning to build websites, one project at a time.  
-Currently exploring web development, 3D on the web, and networking.
+I am a student developing practical skills in web development,  
+3D web graphics, and network design through hands-on projects.
 
-### Tools
+### Technical Skills
 
-HTML • CSS • JavaScript • Three.js • Git • Cisco Packet Tracer
+| Area | Tools |
+|:---:|:---:|
+| Web Development | HTML, CSS, JavaScript |
+| 3D Graphics | Three.js, WebGL |
+| Networking | Cisco Packet Tracer |
+| Version Control | Git, GitHub |
 
-### Featured Project
+### Featured Work
 
-**[My Portfolio](https://github.com/moralemmanuel25-stack/portfolio)**  
-A personal site hosted with GitHub Pages.
+**[Personal Portfolio](https://github.com/moralemmanuel25-stack/portfolio)**  
+A personal website deployed with GitHub Pages.
 
 </div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0a3069,50:1f6feb,100:54aeff&height=100&section=footer" />
