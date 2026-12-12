@@ -1,26 +1,31 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0a3069&height=160&text=Emmanuel%20Moral&fontColor=ffffff&fontSize=42&fontAlignY=42&desc=Student%20%7C%20Aspiring%20Web%20Developer&descSize=17&descAlignY=70" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=220&section=header&text=Emmanuel%20Moral&fontColor=ffffff&fontSize=50&fontAlignY=36&desc=Student%20%E2%80%A2%20Web%20Developer&descAlignY=56" />
 
 <div align="center">
 
-[Portfolio](https://moralemmanuel25-stack.github.io/portfolio/) &nbsp;|&nbsp; [Repositories](https://github.com/moralemmanuel25-stack?tab=repositories)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&center=true&vCenter=true&width=500&lines=Welcome+to+my+profile!;Learning+web+development;Exploring+3D+and+networking" />
 
-### Profile
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-6366f1?style=for-the-badge)](https://moralemmanuel25-stack.github.io/portfolio/)
+![Profile views](https://komarev.com/ghpvc/?username=moralemmanuel25-stack&color=6366f1&style=for-the-badge)
 
-I am a student developing practical skills in web development,  
-3D web graphics, and network design through hands-on projects.
+## 👋 About Me
 
-### Technical Skills
+I'm a student learning to build websites, one project at a time.
 
-| Area | Tools |
-|:---:|:---:|
-| Web Development | HTML, CSS, JavaScript |
-| 3D Graphics | Three.js, WebGL |
-| Networking | Cisco Packet Tracer |
-| Version Control | Git, GitHub |
+🌱 Currently learning web development  
+🧊 Exploring 3D on the web  
+🌐 Practicing network design
 
-### Featured Work
+## 🛠️ Tools
 
-**[Personal Portfolio](https://github.com/moralemmanuel25-stack/portfolio)**  
-A personal website deployed with GitHub Pages.
+![Tools](https://skillicons.dev/icons?i=html,css,js,threejs,git,github)
+
+![Packet Tracer](https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
+
+## 🚀 Featured Project
+
+**[My Portfolio](https://github.com/moralemmanuel25-stack/portfolio)**  
+My personal site, hosted with GitHub Pages.
 
 </div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" />
